@@ -1,0 +1,1001 @@
+ItemName;Brand;Category;StockQty;ArrivalDate;ExpiryDate;DaysUntilExpiry;DailySaleAvg;SpoilageChance;SuggestedAction;StoreLocation;IsSpoiled;OnPromotion;TemperatureSensitive;StoreID;Zone;TemperatureSupport;DistanceToNearestStore;AvgDailySaleInNearbyStores
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_0;West;FALSE;6.1;13.178.196.371.286.600
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_0;North;TRUE;5.0;898.111.835.739.282
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_0;West;FALSE;10.3;17.169.272.791.481.900
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_1;North;TRUE;8.8;1.107.599.655.764.260
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_1;West;FALSE;10.4;46.414.597.333.190.500
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_0;North;TRUE;12.8;19.979.465.960.935.000
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_2;North;TRUE;6.1;8.330.349.530.467.790
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_0;North;TRUE;14.7;2.549.873.415.828.830
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_1;North;TRUE;2.7;4.323.283.412.622.310
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_1;North;TRUE;4.3;13.056.745.783.367.600
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_2;North;TRUE;13.4;18.638.055.308.412.100
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_3;West;FALSE;11.7;1.374.722.070.854.660
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_2;North;TRUE;8.6;15.228.350.037.244.700
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_3;West;FALSE;13.1;12.034.553.856.048.300
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_4;North;TRUE;12.1;21.381.762.811.874.100
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_4;West;FALSE;11.0;12.784.893.077.313.400
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_5;North;TRUE;14.6;13.671.372.729.104.600
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_1;West;FALSE;11.8;17.509.534.591.270.600
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_5;North;TRUE;11.7;918.473.360.546.113
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_2;West;FALSE;8.8;18.628.306.019.960.700
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_3;North;TRUE;3.9;17.582.630.979.301.100
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_2;West;FALSE;7.8;13.991.406.596.879.800
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_6;North;TRUE;6.2;14.039.093.464.301.100
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_6;West;FALSE;5.5;78.726.259.005.084.200
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_4;North;TRUE;12.4;12.047.109.475.475.200
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_3;West;FALSE;7.5;2.550.253.095.085.900
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_5;North;TRUE;3.7;23.368.097.843.347.500
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_3;West;FALSE;9.7;4.092.703.423.630.950
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_7;North;TRUE;9.6;998.200.467.382.371
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_4;West;FALSE;13.3;19.471.692.323.565.100
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_6;North;TRUE;6.9;141.371.559.016.738
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_5;West;FALSE;9.6;10.489.396.985.263.900
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_7;North;TRUE;3.9;5.049.429.827.839.360
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_6;West;FALSE;11.7;16.774.538.800.564.100
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_8;North;TRUE;13.5;19.394.049.193.122.600
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_8;West;FALSE;3.8;3.057.532.088.603.730
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_7;North;TRUE;9.2;11.742.330.189.454.100
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_8;West;FALSE;7.2;11.247.595.042.159.500
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_9;North;TRUE;4.9;7,12535E+15
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_4;West;FALSE;7.9;3.669.707.921.238.140
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_7;North;TRUE;5.5;12.600.092.038.979.500
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_9;North;TRUE;12.7;10.857.347.492.348.000
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_10;North;TRUE;2.3;8.311.994.451.510.690
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_9;North;TRUE;8.5;16.390.997.538.160.100
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_11;North;TRUE;14.9;2.616.908.010.993.000
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_10;North;TRUE;13.1;1.344.976.881.297.340
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_10;North;TRUE;8.1;12.961.849.562.308.900
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_11;North;TRUE;13.4;22.221.072.305.584.500
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_12;North;TRUE;2.2;26.642.722.144.997.500
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_8;North;TRUE;7.8;12.785.956.280.752.700
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_12;North;TRUE;2.6;5,08349E+15
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_13;North;TRUE;8.4;998.253.092.546.004
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_11;North;TRUE;8.1;23.620.404.920.821.700
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_13;North;TRUE;6.1;10.309.820.923.609.200
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_9;North;TRUE;4.5;25.216.302.860.821.300
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_14;North;TRUE;5.8;16.182.931.314.505.000
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_15;North;TRUE;7.0;5,41886E+15
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_12;North;TRUE;2.9;10.270.561.948.039.600
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_13;North;TRUE;12.5;11.378.239.723.077.300
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_16;North;TRUE;14.9;1.937.586.535.714.820
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_17;North;TRUE;6.0;23.976.512.868.572.700
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_14;West;FALSE;2.9;5.999.938.443.126.320
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_15;West;FALSE;10.7;2.440.977.496.682.470
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_5;West;FALSE;2.2;4.632.835.114.944.540
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_16;West;FALSE;11.7;6.374.635.213.367.250
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_6;West;FALSE;5.0;1.936.241.314.112.590
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_7;West;FALSE;12.9;12.211.658.230.858.200
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_17;North;TRUE;5.8;1.021.187.760.000.720
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_18;North;TRUE;14.3;808.786.726.529.187
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_14;North;TRUE;3.6;1.347.911.058.697.350
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_10;North;TRUE;2.1;18.723.659.710.900.100
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_15;North;TRUE;10.0;13.152.453.893.814.800
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_19;North;TRUE;4.1;10.505.198.533.313.900
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_18;North;TRUE;12.5;20.263.337.017.272.600
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_19;North;TRUE;13.9;5.123.480.003.013.660
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_20;West;FALSE;14.9;13.282.495.525.656.300
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_8;West;FALSE;7.6;12.187.361.634.089.300
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_16;West;FALSE;13.3;14.462.011.272.377.600
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_20;North;TRUE;11.3;12.354.655.675.574.200
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_21;West;FALSE;7.0;21.371.239.390.172.900
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_21;North;TRUE;14.5;22.224.292.380.266.800
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_22;West;FALSE;4.4;11.901.207.415.708.100
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_11;North;TRUE;4.9;3.232.295.424.218.530
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_23;West;FALSE;9.1;13.459.271.894.035.700
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_17;North;TRUE;7.2;21.841.969.714.487.000
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_24;West;FALSE;11.3;13.216.134.383.084.800
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_18;North;TRUE;6.8;1.389.741.866.423.120
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_9;West;FALSE;13.7;2.275.786.321.811.590
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_19;North;TRUE;7.2;11.245.337.713.915.800
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_25;North;TRUE;9.9;10.508.048.178.652.400
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_22;North;TRUE;12.5;19.195.677.281.073.200
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_20;North;TRUE;14.3;4.636.375.909.755.490
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_23;North;TRUE;9.3;5,48244E+15
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_12;North;TRUE;7.2;2.232.471.749.672.880
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_26;North;TRUE;9.0;8.244.037.845.131.240
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_24;North;TRUE;6.8;11.502.856.061.971.900
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_21;North;TRUE;13.1;12.484.980.536.156.500
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_13;West;FALSE;3.9;14.362.006.955.130.100
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_22;North;TRUE;10.2;5.134.156.827.101.350
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_10;West;FALSE;2.6;26.952.747.719.811.800
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_27;North;TRUE;6.3;9.010.450.801.444.530
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_14;West;FALSE;2.2;18.413.361.407.489.600
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_15;North;TRUE;2.3;30.934.219.313.836.300
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_28;West;FALSE;6.5;12.682.904.385.072.400
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_29;North;TRUE;6.0;8.908.025.722.771.480
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_23;West;FALSE;6.6;13.860.342.051.167.200
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_16;North;TRUE;6.3;20.166.159.122.013.600
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_30;West;FALSE;10.6;15.962.288.650.992.800
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_25;North;TRUE;11.7;21.406.196.309.089.300
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_24;West;FALSE;10.8;13.162.922.750.062.900
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_31;North;TRUE;2.1;14.416.310.164.098.200
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_32;West;FALSE;9.0;23.923.402.711.384.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_17;North;TRUE;5.5;12.759.736.556.997.000
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_11;West;FALSE;7.0;46.464.642.259.741.300
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_33;North;TRUE;2.8;10.741.726.907.279.300
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_34;West;FALSE;11.3;9.213.323.677.272.920
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_26;North;TRUE;14.8;20.956.991.224.080.200
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_35;West;FALSE;10.9;12.627.603.001.687.700
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_36;North;TRUE;2.7;7.993.618.184.606.950
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_37;West;FALSE;7.0;8.802.100.373.396.880
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_18;North;TRUE;12.0;20.602.001.128.667.400
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_12;West;FALSE;13.5;28.055.176.116.730.700
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_25;North;TRUE;7.4;14.429.563.680.939.800
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_19;North;TRUE;7.6;19.015.229.120.072.800
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_27;North;TRUE;10.7;10.741.679.908.177.100
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_38;North;TRUE;9.5;22.757.395.746.719.900
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_26;North;TRUE;13.8;14.062.615.978.526.700
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_28;North;TRUE;2.4;15.847.439.076.056.600
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_39;North;TRUE;4.5;1.929.114.541.952.600
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_27;West;FALSE;6.0;221.217.299.779.756
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_20;North;TRUE;10.2;20.026.615.284.641.700
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_28;West;FALSE;3.9;10.362.352.461.066.800
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_29;North;TRUE;6.8;13.969.919.007.215.900
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_13;West;FALSE;4.7;4.490.401.128.412.620
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_29;North;TRUE;14.5;13.959.341.513.881.600
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_40;North;TRUE;5.3;14.543.511.428.200.400
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_30;North;TRUE;4.1;29.112.452.589.964.000
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_21;North;TRUE;3.4;2.181.097.293.384.910
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_41;West;FALSE;4.8;11.884.317.134.292.400
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_42;North;TRUE;13.4;7.044.138.071.645.770
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_14;West;FALSE;11.0;2.199.009.772.489.600
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_31;North;TRUE;6.2;970.245.420.339.668
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_32;North;TRUE;6.7;25.049.774.972.086.500
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_22;North;TRUE;2.6;11.889.274.821.751.000
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_43;North;TRUE;2.5;10.238.863.490.818.900
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_30;North;TRUE;7.0;23.035.786.089.339.500
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_33;North;TRUE;3.7;25.485.089.194.796.000
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_31;North;TRUE;2.2;10.107.821.446.394.400
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_34;North;TRUE;2.8;9.373.530.564.809.640
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_44;North;TRUE;3.1;11.080.239.510.630.200
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_32;North;TRUE;2.3;4.255.563.482.929.400
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_45;North;TRUE;5.8;8.269.674.635.607.800
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_33;North;TRUE;14.8;13.994.454.189.529.100
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_34;North;TRUE;8.1;13.614.357.954.235.200
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_23;North;TRUE;7.8;2.595.818.349.732.220
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_46;North;TRUE;4.0;77.106.281.302.908
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_35;North;TRUE;13.6;23.416.833.020.590.300
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_47;North;TRUE;7.2;13.631.404.595.093.100
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_24;North;TRUE;8.1;20.864.712.789.593.100
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_36;North;TRUE;5.5;19.911.568.912.019.700
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_37;North;TRUE;13.1;1.751.829.701.159.420
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_38;North;TRUE;11.7;4.953.354.735.954.420
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_15;West;FALSE;3.6;6.091.653.324.219.060
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_48;North;TRUE;11.7;12.221.381.162.809.500
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_39;North;TRUE;4.6;5,32083E+15
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_25;North;TRUE;14.9;15.169.216.917.531.000
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_26;North;TRUE;4.5;4.164.353.553.482.530
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_49;North;TRUE;11.5;11.014.136.717.955.500
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_35;North;TRUE;8.0;5.204.514.120.956.160
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_27;North;TRUE;2.4;20.201.348.848.133.300
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_50;North;TRUE;6.4;14.523.430.718.350.800
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_28;North;TRUE;5.8;18.607.592.502.434.500
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_40;North;TRUE;6.5;5.811.750.067.291.720
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_51;North;TRUE;10.7;20.042.690.037.882.300
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_36;West;FALSE;5.6;11.640.395.062.835.400
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_52;North;TRUE;11.0;6.179.841.336.439.770
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_37;West;FALSE;14.0;11.976.405.613.326.600
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_41;North;TRUE;6.4;2.426.385.863.647.380
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_38;West;FALSE;8.1;13.663.122.501.148.400
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_16;West;FALSE;5.8;4.068.771.751.310.260
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_17;West;FALSE;13.1;12.951.608.562.206.800
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_42;North;TRUE;12.4;1.855.922.787.501.460
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_43;North;TRUE;2.3;191.635.945.697.461
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_39;West;FALSE;13.0;12.423.330.080.312.300
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_44;North;TRUE;14.2;21.716.830.736.960.700
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_40;West;FALSE;5.1;11.530.870.972.023.100
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_53;West;FALSE;13.6;1.307.631.332.467.670
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_41;West;FALSE;2.4;1.386.809.376.292.990
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_18;West;FALSE;4.3;18.201.946.605.057.500
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_42;West;FALSE;6.6;9.999.784.946.387.040
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_19;West;FALSE;14.8;5.934.264.599.052.240
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_20;West;FALSE;8.2;27.937.149.021.908.200
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_43;North;TRUE;14.6;12.370.107.727.344.000
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_45;North;TRUE;4.2;6,61938E+15
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_46;North;TRUE;10.5;22.769.063.607.823.400
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_44;North;TRUE;5.8;5.025.474.200.250.200
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_45;West;FALSE;5.5;19.058.312.939.768.200
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_46;North;TRUE;12.2;19.815.661.800.152.000
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_21;West;FALSE;9.5;2.423.643.333.807.480
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_54;North;TRUE;6.2;1.155.730.828.601.300
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_47;North;TRUE;10.9;12.758.948.404.014.000
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_29;North;TRUE;8.9;7.929.286.760.497.270
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_47;North;TRUE;10.8;4,9061E+15
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_55;North;TRUE;14.4;19.471.943.181.066.900
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_30;North;TRUE;7.3;10.678.006.118.328.000
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_56;North;TRUE;3.5;10.429.822.042.750.200
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_31;North;TRUE;8.0;16.465.170.989.448.000
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_48;North;TRUE;2.9;11.760.386.169.777.400
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_49;North;TRUE;7.1;13.008.126.073.258.500
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_48;North;TRUE;3.2;5,61964E+15
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_49;North;TRUE;6.0;26.279.134.309.414.900
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_50;North;TRUE;8.6;23.555.345.090.470.200
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_50;North;TRUE;12.2;77.715.421.048.199.300
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_57;North;TRUE;6.9;10.701.597.085.127.800
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_58;West;FALSE;8.1;299.794.281.262.086
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_51;North;TRUE;10.1;16.280.982.284.271.900
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_32;West;FALSE;2.4;8.065.967.435.703.430
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_59;North;TRUE;2.0;9.720.289.320.273.660
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_22;West;FALSE;9.7;15.315.659.113.325.700
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_33;North;TRUE;2.7;38.006.769.795.904.500
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_60;North;TRUE;8.1;9.401.435.141.061.890
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_61;North;TRUE;3.6;14.755.742.143.776.800
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_51;North;TRUE;14.9;28.478.040.858.955.100
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_52;North;TRUE;12.1;22.424.720.551.489.200
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_34;North;TRUE;2.4;424.657.132.219.609
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_35;North;TRUE;10.3;406.408.059.362.634
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_52;North;TRUE;5.4;11.495.258.125.951.600
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_53;North;TRUE;12.5;16.543.789.603.102.300
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_36;North;TRUE;7.6;20.155.064.630.761.100
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_37;North;TRUE;5.0;1.775.095.303.066.920
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_53;North;TRUE;5.4;1.790.196.827.158.620
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_38;North;TRUE;3.8;4.045.695.449.188.190
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_54;North;TRUE;13.3;9.766.950.230.782.560
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_55;North;TRUE;13.1;5,85679E+15
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_56;North;TRUE;4.6;4.415.558.039.121.850
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_54;West;FALSE;14.6;13.522.657.867.703.300
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_57;North;TRUE;6.5;2.090.565.717.245.640
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_55;West;FALSE;13.7;1.342.249.464.331.370
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_39;North;TRUE;13.4;12.639.068.693.362.800
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_23;West;FALSE;4.1;20.174.992.897.688.800
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_58;North;TRUE;13.6;5,42974E+14
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_59;North;TRUE;13.5;16.317.317.995.550.100
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_40;North;TRUE;14.0;2.814.099.413.357.590
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_60;North;TRUE;12.2;22.348.556.525.664.300
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_56;North;TRUE;5.1;4.014.848.053.364.730
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_57;West;FALSE;9.5;9.693.836.281.243.700
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_61;North;TRUE;3.4;4.240.478.699.423.160
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_62;West;FALSE;15.0;13.594.152.912.692.400
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_58;North;TRUE;8.1;1.589.196.032.218.570
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_63;West;FALSE;8.6;7.379.854.424.987.330
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_59;North;TRUE;13.1;19.010.412.077.374.700
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_41;West;FALSE;13.0;945.090.723.296.851
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_42;North;TRUE;14.0;8.732.652.868.346.550
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_64;West;FALSE;5.1;75.560.495.666.678.000
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_43;North;TRUE;5.9;1.147.451.307.067.720
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_65;West;FALSE;12.3;28.119.218.017.332.200
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_66;North;TRUE;8.7;25.949.991.711.395.300
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_67;West;FALSE;13.4;14.275.960.131.734.200
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_62;North;TRUE;5.0;7,02505E+15
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_68;West;FALSE;4.5;9.773.977.023.436.340
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_24;West;FALSE;4.3;17.696.946.058.517.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_69;West;FALSE;12.7;2.484.764.168.338.710
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_60;North;TRUE;2.3;12.359.708.712.555.500
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_70;West;FALSE;13.1;23.231.400.920.898.900
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_71;North;TRUE;2.9;17.156.042.321.792.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_72;West;FALSE;4.0;20.330.771.716.349.400
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_73;North;TRUE;13.7;9.232.483.398.435.940
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_74;West;FALSE;11.8;9.259.686.023.144.120
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_44;North;TRUE;5.1;4.146.823.306.707.190
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_61;West;FALSE;9.0;10.362.075.091.380.700
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_62;North;TRUE;9.6;10.491.756.679.883.400
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_45;West;FALSE;14.2;10.583.978.531.923.800
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_63;North;TRUE;11.6;5.794.683.856.860.750
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_63;West;FALSE;12.7;10.417.276.000.201.300
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_64;North;TRUE;2.5;9.776.070.940.105.720
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_75;West;FALSE;5.2;7.758.000.339.879.610
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_65;North;TRUE;5.4;11.744.531.627.414.500
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_25;West;FALSE;14.1;18.814.315.526.292.000
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_46;North;TRUE;8.8;7.338.581.390.866.380
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_64;North;TRUE;2.2;23.680.444.957.371.100
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_47;North;TRUE;6.0;7.940.442.140.309.590
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_76;West;FALSE;3.5;8.166.836.518.268.460
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_65;North;TRUE;9.8;2.441.307.412.946.510
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_77;West;FALSE;6.9;18.001.614.911.016.600
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_66;West;FALSE;3.8;11.406.465.769.956.500
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_78;West;FALSE;11.0;7.945.850.315.215.370
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_26;West;FALSE;5.1;6.582.404.722.490.610
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_48;West;FALSE;5.8;14.655.483.799.146.700
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_66;North;TRUE;2.1;23.446.876.672.383.600
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_27;West;FALSE;4.0;15.395.012.608.922.600
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_67;North;TRUE;13.7;22.680.813.393.028.400
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_79;North;TRUE;11.5;2.441.996.071.327.990
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_80;West;FALSE;4.3;1.172.572.826.822.860
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_68;North;TRUE;14.0;418.544.826.516.638
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_67;West;FALSE;8.1;5.326.234.856.770.130
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_69;North;TRUE;10.5;1.856.378.100.223.690
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_81;West;FALSE;9.8;14.796.663.912.228.400
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_82;West;FALSE;2.6;8.878.790.528.401.780
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_28;West;FALSE;5.8;2.083.254.297.603.930
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_49;West;FALSE;4.0;22.753.051.504.744.600
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_83;West;FALSE;4.5;27.417.436.562.911.200
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_68;West;FALSE;3.1;11.160.228.903.739.700
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_29;West;FALSE;5.4;27.233.162.536.725.800
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_30;West;FALSE;11.5;19.617.000.721.230.100
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_69;West;FALSE;12.6;10.449.095.397.748.400
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_50;North;TRUE;10.8;20.226.526.839.123.500
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_51;West;FALSE;11.7;71.759.765.123.923.700
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_84;North;TRUE;3.6;951.526.125.521.794
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_52;West;FALSE;3.0;14.166.250.600.342.100
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_70;North;TRUE;6.6;581.288.303.599.399
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_31;West;FALSE;4.9;3.744.706.920.676.570
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_71;North;TRUE;9.8;6,56635E+15
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_53;North;TRUE;6.7;24.128.619.966.780.500
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_32;West;FALSE;4.5;4.209.856.272.769.770
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_70;North;TRUE;11.5;14.402.281.125.816.300
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_72;North;TRUE;12.8;19.999.840.821.490.900
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_54;North;TRUE;10.1;3.739.505.297.361.610
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_73;North;TRUE;8.6;9.730.065.196.962.490
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_55;North;TRUE;9.2;14.774.970.045.290.600
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_71;North;TRUE;13.5;11.241.776.822.652.400
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_74;North;TRUE;8.8;15.950.129.015.630.100
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_56;North;TRUE;7.4;22.393.386.012.837.000
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_85;West;FALSE;4.0;14.443.160.940.418.400
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_75;North;TRUE;14.4;19.765.669.316.847.900
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_86;West;FALSE;10.8;10.536.581.554.965.200
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_87;West;FALSE;3.8;12.698.578.489.971.000
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_33;West;FALSE;12.7;27.673.166.033.037.900
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_88;West;FALSE;13.7;20.165.572.809.954.700
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_89;North;TRUE;3.3;2.015.606.764.234.590
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_90;West;FALSE;3.8;10.797.208.222.647.400
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_72;North;TRUE;9.8;11.495.096.219.675.700
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_91;West;FALSE;13.6;19.462.911.382.423.400
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_92;North;TRUE;10.9;12.199.073.404.627.900
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_34;West;FALSE;9.6;5.505.978.646.556.900
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_73;North;TRUE;11.9;8.731.847.990.864.730
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_57;North;TRUE;3.8;10.042.931.704.321.000
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_74;North;TRUE;4.7;4.626.973.509.872.400
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_58;North;TRUE;3.6;12.975.287.969.198.100
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_76;North;TRUE;12.4;17.914.487.859.743.400
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_75;North;TRUE;2.0;9.817.111.047.417.630
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_93;West;FALSE;11.4;2.411.003.359.332.270
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_94;North;TRUE;4.7;11.027.608.593.902.000
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_35;West;FALSE;8.6;213.944.949.692.761
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_59;North;TRUE;13.0;23.670.415.065.118.000
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_95;West;FALSE;5.7;6.134.536.125.197.540
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_77;North;TRUE;3.9;5.707.045.758.416.680
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_96;West;FALSE;2.4;7.091.181.372.420.420
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_78;North;TRUE;7.7;17.948.713.865.793.800
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_97;West;FALSE;12.9;27.902.147.499.500.900
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_60;North;TRUE;11.9;28.122.298.979.017.900
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_98;West;FALSE;5.0;26.734.094.421.410.000
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_76;North;TRUE;7.6;10.085.701.996.920.800
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_36;West;FALSE;5.9;39.562.315.252.292.800
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_61;North;TRUE;11.9;20.902.399.402.311.700
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_79;North;TRUE;5.6;18.667.704.932.770.800
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_99;North;TRUE;10.2;22.531.991.263.279.100
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_80;North;TRUE;13.5;11.965.990.175.029
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_81;North;TRUE;4.7;1.937.254.866.401.520
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_82;North;TRUE;8.9;1.095.564.777.619.930
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_100;West;FALSE;9.9;10.770.168.252.292.200
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_62;North;TRUE;3.4;2.271.143.828.859.960
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_77;West;FALSE;5.1;15.882.960.365.965.200
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_63;North;TRUE;4.0;181.943.594.540.982
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_101;West;FALSE;14.1;7.972.352.958.330.710
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_83;North;TRUE;4.4;2.530.248.462.655.540
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_102;West;FALSE;8.4;10.883.757.491.802.300
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_64;North;TRUE;5.0;1.659.424.312.273.910
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_103;West;FALSE;11.9;32.523.022.718.377.300
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_84;North;TRUE;7.6;5.147.934.427.138.060
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_104;West;FALSE;7.6;11.469.523.926.826.000
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_85;North;TRUE;4.0;5.119.796.129.137.920
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_78;West;FALSE;12.5;11.074.195.210.657.000
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_86;North;TRUE;4.6;18.087.876.818.347.900
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_105;West;FALSE;7.1;1.939.432.382.381.340
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_65;West;FALSE;14.5;17.317.146.653.456.700
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_66;West;FALSE;4.4;23.638.840.789.946.000
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_106;West;FALSE;7.6;8.467.968.221.326.090
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_37;West;FALSE;4.8;176.546.739.557.074
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_107;West;FALSE;3.5;18.392.930.241.972.400
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_87;North;TRUE;5.0;4.696.634.253.197.570
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_108;West;FALSE;7.9;20.406.365.566.281.700
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_109;West;FALSE;10.3;13.518.353.305.956.500
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_38;West;FALSE;12.9;15.617.590.881.451.800
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_39;West;FALSE;11.5;16.620.783.701.064.200
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_79;North;TRUE;14.3;13.751.274.912.742.000
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_67;North;TRUE;13.0;17.038.609.525.328.500
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_80;North;TRUE;11.0;1.005.024.697.580.680
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_81;North;TRUE;12.0;13.874.301.371.572.600
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_88;North;TRUE;8.1;2.300.268.637.304.100
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_68;North;TRUE;5.2;2.333.539.214.056.190
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_89;North;TRUE;3.6;22.999.188.604.050.100
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_90;North;TRUE;10.7;18.107.754.637.333.500
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_69;North;TRUE;2.7;16.089.499.509.280.600
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_91;North;TRUE;11.4;20.139.481.084.436.300
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_70;North;TRUE;13.7;2.193.787.663.666.370
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_92;North;TRUE;2.3;541.810.370.590.031
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_71;North;TRUE;5.7;29.827.240.250.238.400
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_110;West;FALSE;13.8;1.189.711.289.955.290
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_93;North;TRUE;8.3;4.739.313.385.114.570
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_40;West;FALSE;11.6;5.873.471.608.229.890
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_111;North;TRUE;11.1;22.363.598.781.649.700
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_82;North;TRUE;11.5;11.454.159.129.912.100
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_112;North;TRUE;4.8;928.850.360.078.035
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_94;North;TRUE;5.0;17.786.175.045.570.500
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_113;North;TRUE;6.4;26.869.915.008.196.000
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_114;North;TRUE;6.2;17.663.302.642.363.500
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_83;North;TRUE;3.5;11.839.120.231.305.100
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_72;North;TRUE;14.1;38.041.754.957.362.200
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_73;North;TRUE;9.2;21.328.680.734.084.500
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_115;North;TRUE;6.1;10.501.131.687.735.400
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_84;North;TRUE;11.5;1.376.848.084.643.350
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_95;North;TRUE;3.0;19.213.949.604.276.300
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_96;North;TRUE;9.2;21.337.503.123.645.200
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_74;North;TRUE;5.7;16.116.253.557.101.800
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_85;North;TRUE;4.9;1.224.402.042.875.300
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_116;North;TRUE;5.0;5.652.635.685.503.170
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_117;North;TRUE;9.9;10.135.195.292.690.000
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_118;North;TRUE;5.9;20.717.172.452.933.100
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_86;North;TRUE;7.5;15.922.376.598.581.100
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_97;North;TRUE;3.4;13.613.452.497.916.500
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_98;North;TRUE;3.0;25.841.357.221.061.900
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_99;North;TRUE;5.0;5.116.066.595.573.320
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_100;North;TRUE;12.7;15.154.031.148.548.300
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_75;North;TRUE;7.9;8.529.438.371.873.340
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_87;West;FALSE;12.6;1.485.469.028.492.090
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_101;North;TRUE;5.2;5.641.237.402.868.880
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_41;West;FALSE;9.7;23.757.265.752.428.900
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_76;West;FALSE;12.0;26.018.518.169.682.000
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_102;North;TRUE;14.0;12.006.698.724.759.400
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_119;West;FALSE;8.9;12.905.509.886.974.500
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_103;North;TRUE;6.3;14.034.222.669.382.500
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_42;West;FALSE;6.2;17.033.001.997.425.000
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_43;West;FALSE;3.0;3.871.756.136.815.010
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_88;North;TRUE;5.2;13.163.816.451.169.200
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_120;West;FALSE;6.2;8.249.257.448.728.090
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_77;North;TRUE;14.1;13.261.310.482.428.700
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_78;West;FALSE;13.9;8.062.770.302.050.490
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_121;North;TRUE;14.0;12.634.150.803.196.100
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_44;West;FALSE;10.7;13.963.864.174.267.400
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_89;North;TRUE;13.8;14.835.714.342.006.700
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_122;West;FALSE;8.5;9.741.409.861.587.660
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_104;North;TRUE;5.0;22.102.430.261.559.400
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_123;West;FALSE;8.8;15.078.476.566.225.500
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_124;North;TRUE;11.2;991.352.706.161.199
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_45;West;FALSE;6.5;27.199.579.812.994.100
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_125;North;TRUE;7.7;17.141.262.433.427.400
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_46;West;FALSE;4.9;3.557.497.985.863.890
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_105;North;TRUE;9.9;4.326.110.545.700.050
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_90;West;FALSE;2.3;426.058.741.781.639
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_106;North;TRUE;11.2;7.479.835.536.289.960
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_126;West;FALSE;9.4;2.223.261.251.994.110
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_107;North;TRUE;8.6;6,17542E+15
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_127;West;FALSE;10.1;11.095.432.132.326.400
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_128;North;TRUE;12.4;1.576.223.841.267.870
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_47;West;FALSE;6.5;24.358.722.802.864.900
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_108;North;TRUE;5.4;18.458.554.742.334.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_79;North;TRUE;6.0;1.090.341.112.051.320
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_109;North;TRUE;13.0;9.483.156.511.383.930
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_129;North;TRUE;7.9;6.038.922.101.754.290
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_91;West;FALSE;6.3;11.770.174.768.884.500
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_130;North;TRUE;7.0;10.731.116.597.299.800
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_131;West;FALSE;11.7;2.620.940.803.573.790
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_110;North;TRUE;8.8;32.858.773.544.263.900
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_80;West;FALSE;13.2;2.243.332.510.184.640
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_92;North;TRUE;2.7;142.319.456.944.845
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_81;West;FALSE;14.2;23.917.429.437.323.100
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_93;North;TRUE;3.9;12.147.626.584.893.600
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_132;West;FALSE;5.6;10.207.279.040.927.400
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_94;North;TRUE;6.5;1.002.413.099.232.050
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_133;West;FALSE;14.7;13.551.284.138.043.100
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_95;North;TRUE;8.2;13.217.883.524.381.600
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_96;West;FALSE;11.5;25.281.463.532.369.600
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_82;North;TRUE;3.1;4.122.240.895.756.630
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_83;West;FALSE;10.8;1.685.225.458.122.830
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_134;North;TRUE;7.6;820.189.107.263.788
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_84;West;FALSE;11.8;10.202.690.607.477.000
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_97;North;TRUE;4.0;14.248.520.669.248.000
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_48;West;FALSE;6.6;1.608.396.551.099.300
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_111;North;TRUE;7.2;10.302.097.307.262.000
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_49;West;FALSE;5.0;12.440.804.004.244.800
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_50;West;FALSE;8.8;13.392.068.607.308.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_135;North;TRUE;10.9;21.727.267.415.673.300
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_136;North;TRUE;7.3;12.679.821.212.486.900
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_112;North;TRUE;5.8;19.701.492.892.774.100
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_98;North;TRUE;12.3;23.723.111.916.588.700
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_113;North;TRUE;14.3;722.778.967.542.782
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_99;North;TRUE;13.4;9.846.202.970.021.160
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_114;North;TRUE;9.5;4.767.143.387.631.460
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_85;North;TRUE;12.6;23.413.876.940.877.300
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_100;West;FALSE;11.6;15.174.510.410.176.700
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_101;North;TRUE;7.5;12.067.135.158.150.900
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_51;West;FALSE;8.5;6.453.984.277.672.250
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_115;North;TRUE;11.7;6,45099E+15
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_137;North;TRUE;10.5;8.236.992.950.766.930
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_116;North;TRUE;5.6;1.646.924.882.754.370
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_117;North;TRUE;2.9;2.766.038.076.926.370
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_86;West;FALSE;12.4;8.566.405.803.315.130
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_87;North;TRUE;5.6;17.582.836.787.670.400
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_138;West;FALSE;14.7;11.042.663.657.901.100
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_118;North;TRUE;14.0;18.395.498.379.887.300
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_52;West;FALSE;11.0;4.746.548.124.694.660
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_139;West;FALSE;4.1;13.833.024.804.094.400
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_102;West;FALSE;14.5;11.540.131.239.703.800
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_88;West;FALSE;13.5;10.299.338.572.123.300
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_140;West;FALSE;2.5;1.467.100.424.644.980
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_89;West;FALSE;7.3;2.207.303.851.906.870
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_103;West;FALSE;4.3;97.422.248.002.142
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_141;West;FALSE;10.4;17.248.218.503.440.200
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_104;West;FALSE;7.5;10.241.206.530.629.200
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_90;West;FALSE;7.0;34.152.974.304.333.300
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_53;West;FALSE;10.0;24.167.893.888.097.300
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_105;West;FALSE;3.3;8.423.097.028.665.670
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_54;West;FALSE;14.6;21.966.568.407.434.200
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_106;West;FALSE;3.5;1.188.427.412.278.110
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_107;North;TRUE;14.0;4.976.973.227.179.300
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_142;West;FALSE;7.5;13.652.995.302.782.400
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_108;North;TRUE;13.8;14.239.816.358.187.600
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_109;West;FALSE;8.1;1.141.120.944.035.910
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_143;North;TRUE;9.5;16.386.089.794.477.600
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_91;West;FALSE;10.3;18.870.089.024.982.700
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_92;North;TRUE;9.9;9.089.118.015.851.690
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_144;West;FALSE;2.8;21.073.792.299.675.100
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_119;North;TRUE;2.2;9.601.335.914.256.030
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_55;West;FALSE;5.2;439.142.944.053.127
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_120;North;TRUE;13.2;23.026.901.275.143.900
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_110;North;TRUE;3.1;10.508.786.293.252.100
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_145;West;FALSE;5.3;13.234.473.319.126.600
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_121;North;TRUE;10.3;5,72059E+15
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_56;West;FALSE;13.6;5.539.929.788.588.990
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_57;West;FALSE;8.7;15.046.790.809.543.900
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_146;West;FALSE;3.1;11.462.173.897.979.200
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_58;West;FALSE;14.5;21.756.714.995.396.300
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_147;West;FALSE;4.3;14.022.780.267.466.000
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_59;West;FALSE;14.7;20.777.600.100.301.600
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_148;West;FALSE;9.6;12.877.247.858.264.900
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_111;West;FALSE;4.8;9.467.705.753.086.130
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_60;West;FALSE;7.9;1.312.068.291.276.260
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_149;West;FALSE;11.7;12.350.157.391.087.200
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_112;West;FALSE;12.3;1.419.509.229.993.050
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_93;West;FALSE;9.5;35.162.482.759.440.500
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_61;West;FALSE;11.4;4.544.372.787.099.510
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_150;West;FALSE;9.2;12.278.950.528.763.600
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_151;West;FALSE;8.5;25.873.977.840.680.300
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_94;West;FALSE;9.6;1.711.238.072.743.410
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_113;West;FALSE;5.2;13.123.216.451.250.700
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_62;West;FALSE;2.1;61.205.044.204.542.500
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_152;West;FALSE;11.9;158.338.594.152.068
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_153;West;FALSE;12.1;10.952.986.208.941.600
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_63;West;FALSE;5.4;24.689.916.482.143.700
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_64;West;FALSE;11.0;20.563.842.855.249.400
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_154;North;TRUE;11.4;22.075.199.756.659.200
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_122;North;TRUE;3.4;15.738.278.458.766.600
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_123;North;TRUE;2.7;6,12755E+15
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_155;West;FALSE;2.3;25.785.351.939.844.600
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_124;North;TRUE;2.2;5.591.706.986.163.030
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_95;West;FALSE;10.3;19.966.088.229.015.900
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_114;North;TRUE;11.2;11.677.863.075.180.900
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_115;West;FALSE;4.7;15.351.088.945.468.300
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_125;North;TRUE;3.6;15.507.438.675.638.400
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_65;West;FALSE;7.2;6.117.340.392.336.160
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_156;North;TRUE;2.7;30.962.504.230.591.000
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_96;North;TRUE;6.7;18.546.091.400.437.800
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_126;North;TRUE;2.6;1.222.282.720.625.090
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_127;North;TRUE;4.1;10.749.727.595.663.200
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_116;North;TRUE;12.0;10.250.617.551.898.100
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_97;West;FALSE;14.7;7.930.679.598.336.800
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_117;North;TRUE;4.1;9.867.972.969.078.390
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_66;West;FALSE;7.9;6.340.055.650.822.860
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_128;North;TRUE;10.8;24.713.487.878.259.100
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_157;North;TRUE;8.8;8.120.199.338.163.920
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_158;North;TRUE;8.6;12.913.868.872.995.300
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_159;North;TRUE;10.8;6.998.829.111.998.640
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_160;North;TRUE;9.7;10.541.434.372.700.300
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_161;North;TRUE;3.9;7.254.525.038.874.460
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_162;North;TRUE;13.2;2.509.260.531.254.030
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_98;North;TRUE;12.2;3.202.623.545.698.130
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_99;North;TRUE;5.9;9.778.841.068.179.790
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_129;North;TRUE;9.7;2.435.878.163.868.310
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_100;North;TRUE;2.7;17.047.183.366.306.100
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_163;North;TRUE;5.5;5.868.449.424.863.040
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_164;North;TRUE;12.4;15.235.592.722.567.900
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_101;North;TRUE;8.1;1.280.488.705.572.390
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_130;North;TRUE;8.8;21.143.932.731.584.500
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_131;North;TRUE;14.2;435.013.418.688.547
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_132;North;TRUE;11.5;5.867.087.146.132.540
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_133;North;TRUE;12.5;926.103.891.402.193
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_118;West;FALSE;7.2;10.216.208.952.635.900
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_165;West;FALSE;9.7;13.319.056.604.171.700
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_67;West;FALSE;6.8;2.243.370.908.722.090
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_119;West;FALSE;4.5;12.639.882.316.555.700
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_134;North;TRUE;7.2;5.770.051.946.806.010
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_68;West;FALSE;13.4;36.390.427.534.463.500
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_135;North;TRUE;2.6;12.384.087.380.441.900
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_136;North;TRUE;2.8;9.229.978.271.135.620
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_120;North;TRUE;9.4;16.583.530.751.520.000
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_166;West;FALSE;10.5;8.523.139.014.801.440
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_121;North;TRUE;14.6;15.921.234.692.262.500
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_167;West;FALSE;2.9;14.247.888.515.838.900
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_137;North;TRUE;6.8;13.376.033.758.242.800
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_122;West;FALSE;14.3;12.327.351.112.468.600
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_168;North;TRUE;4.0;9.767.687.796.825.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_102;West;FALSE;6.5;13.645.936.757.982.800
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_138;North;TRUE;4.7;2.249.607.093.428.050
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_123;West;FALSE;14.9;11.733.275.224.856.100
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_169;West;FALSE;13.7;18.770.964.705.740.100
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_69;West;FALSE;5.9;2.021.402.804.691.490
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_103;West;FALSE;3.5;20.552.101.235.354.100
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_170;North;TRUE;6.3;10.110.982.769.426.800
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_70;West;FALSE;7.3;2.416.938.635.963.580
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_139;North;TRUE;9.7;12.039.332.614.653.300
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_71;West;FALSE;14.8;26.922.000.310.019.200
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_104;North;TRUE;3.1;17.717.025.652.219.200
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_105;North;TRUE;10.6;13.964.695.316.667.700
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_171;North;TRUE;6.8;9.872.459.860.238
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_172;North;TRUE;4.7;11.618.140.625.829.300
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_106;North;TRUE;13.0;12.135.413.440.042.300
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_140;North;TRUE;8.5;27.507.403.540.727.700
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_141;North;TRUE;6.9;18.570.221.897.306.800
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_173;North;TRUE;2.3;10.051.771.106.913.500
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_174;North;TRUE;5.4;288.440.506.669.908
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_142;North;TRUE;8.3;8.846.704.055.807.690
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_143;North;TRUE;11.9;1.361.633.322.251.620
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_175;North;TRUE;2.8;29.351.913.910.758.500
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_144;North;TRUE;13.1;13.500.228.055.562.300
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_124;North;TRUE;10.1;1.067.635.726.786.520
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_125;North;TRUE;6.1;4.456.910.425.256.530
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_176;North;TRUE;6.5;7.737.654.460.937.960
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_145;North;TRUE;7.3;23.238.109.043.597.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_177;North;TRUE;13.9;1.991.118.421.588.250
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_146;North;TRUE;9.7;25.281.749.819.477.200
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_178;North;TRUE;6.8;23.704.495.744.871.100
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_179;North;TRUE;8.1;31.144.793.246.733.500
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_107;North;TRUE;8.7;21.722.909.965.720.500
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_180;North;TRUE;13.7;23.056.029.677.770.700
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_147;North;TRUE;11.3;6,92257E+15
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_108;North;TRUE;2.6;10.348.409.020.574.600
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_181;North;TRUE;12.5;5.832.903.377.585.050
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_126;North;TRUE;12.4;14.494.121.763.281.400
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_109;North;TRUE;2.6;960.525.678.390.045
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_127;North;TRUE;6.8;8.287.639.072.952.790
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_182;North;TRUE;2.5;12.767.742.308.265.600
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_183;North;TRUE;4.4;24.087.942.254.967.200
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_128;North;TRUE;5.3;1.232.621.819.224.190
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_129;North;TRUE;8.6;11.876.623.880.583.700
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_148;North;TRUE;5.9;10.125.259.637.016.200
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_149;North;TRUE;3.5;25.569.787.857.474.500
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_110;North;TRUE;10.8;13.584.989.623.364.400
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_111;West;FALSE;13.8;18.276.663.945.362.900
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_184;North;TRUE;12.3;15.018.894.910.875.500
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_185;West;FALSE;9.2;28.818.681.399.700.000
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_112;North;TRUE;3.7;2.430.874.531.463.550
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_186;West;FALSE;3.9;2.622.736.760.312.010
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_150;North;TRUE;13.8;1.031.429.168.045.670
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_72;West;FALSE;13.4;13.105.496.479.542.000
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_130;North;TRUE;11.1;12.487.053.269.999.900
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_131;North;TRUE;10.4;1.018.787.271.667.160
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_187;North;TRUE;5.8;27.232.019.347.677.900
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_188;North;TRUE;6.2;2.321.210.500.184.610
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_189;North;TRUE;10.9;1.101.549.951.833.110
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_113;North;TRUE;10.5;15.468.870.050.339.600
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_132;North;TRUE;6.0;8.995.481.855.633.570
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_190;North;TRUE;5.9;115.376.985.985.715
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_133;North;TRUE;11.5;5.439.193.436.766.360
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_191;North;TRUE;2.5;10.865.375.998.456.200
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_114;North;TRUE;14.6;3.777.889.058.948.040
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_134;North;TRUE;7.3;10.250.566.741.149.500
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_151;North;TRUE;4.2;15.278.699.070.662.600
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_135;North;TRUE;11.6;9.064.067.608.812.620
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_192;West;FALSE;9.6;1.282.686.342.029.540
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_193;North;TRUE;8.0;11.519.269.944.554.600
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_73;West;FALSE;10.1;5.481.977.000.802.750
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_152;North;TRUE;3.3;2.167.527.639.931.430
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_194;North;TRUE;4.9;15.543.037.823.756.200
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_153;North;TRUE;5.6;12.171.411.677.651.500
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_154;North;TRUE;8.5;17.998.938.737.879.200
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_195;North;TRUE;14.6;26.216.425.575.446.800
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_136;North;TRUE;2.9;15.149.454.540.293.400
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_196;North;TRUE;10.0;13.242.858.649.535.800
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_155;North;TRUE;2.4;5,73199E+15
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_156;North;TRUE;12.2;29.508.460.507.688.600
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_197;West;FALSE;2.4;13.007.213.324.389.600
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_157;North;TRUE;6.2;6,94781E+15
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_137;West;FALSE;14.6;13.191.294.412.977.300
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_158;North;TRUE;11.9;16.108.848.064.141.100
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_74;West;FALSE;11.2;6.232.631.236.018.960
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_159;North;TRUE;4.4;24.335.591.027.041.100
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_138;North;TRUE;10.5;10.375.337.518.618.300
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_198;North;TRUE;3.9;9.286.593.282.603.070
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_160;North;TRUE;2.4;993.753.535.260.322
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_161;North;TRUE;6.2;19.116.389.684.504.800
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_115;North;TRUE;13.5;22.106.036.467.253.200
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_199;West;FALSE;13.8;15.110.117.496.618.100
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_200;North;TRUE;10.7;15.759.351.459.194.100
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_139;West;FALSE;5.8;4.068.557.410.058.200
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_162;North;TRUE;8.4;1.192.301.284.252.420
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_140;West;FALSE;14.1;12.538.684.187.122.400
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_201;North;TRUE;4.2;14.926.487.253.656.000
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_141;West;FALSE;14.4;14.154.783.234.500.000
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_202;North;TRUE;6.9;1.111.104.481.062.030
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_142;West;FALSE;13.3;15.499.591.945.449.400
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_143;North;TRUE;12.9;12.912.321.228.648.200
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_75;West;FALSE;15.0;4.305.852.691.189.440
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_203;North;TRUE;14.6;126.357.024.450.719
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_144;North;TRUE;7.2;4.540.764.693.450.450
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_116;North;TRUE;11.9;11.195.858.559.135.000
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_163;North;TRUE;6.8;18.051.305.954.679.000
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_204;North;TRUE;4.4;7.877.193.354.171.580
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_76;West;FALSE;2.1;498.256.470.170.341
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_205;North;TRUE;10.2;11.097.148.875.692.200
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_145;North;TRUE;11.3;9.588.932.925.479.630
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_146;North;TRUE;8.6;10.363.547.355.251.500
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_147;North;TRUE;8.9;10.981.281.111.425.000
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_117;North;TRUE;9.9;2.206.536.090.700.510
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_206;North;TRUE;3.8;18.565.151.256.286.700
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_164;North;TRUE;2.5;31.971.288.023.084.100
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_148;North;TRUE;9.8;14.239.491.936.294.300
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_77;West;FALSE;7.9;14.277.671.798.150.900
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_207;North;TRUE;9.6;18.616.901.126.111.100
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_208;North;TRUE;6.0;8.205.506.290.633.800
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_165;North;TRUE;10.8;9.031.626.314.047.000
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_166;North;TRUE;3.4;22.946.845.289.339.400
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_209;North;TRUE;13.5;980.566.134.760.325
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_210;North;TRUE;11.8;28.552.561.678.005.400
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_167;North;TRUE;13.5;20.843.979.504.039.500
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_168;North;TRUE;6.0;16.251.003.384.392.400
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_149;North;TRUE;9.3;1.188.198.602.954.910
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_150;North;TRUE;3.4;16.561.513.465.153.900
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_169;North;TRUE;9.4;5,26926E+15
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_170;North;TRUE;4.2;1.763.556.276.603.110
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_171;North;TRUE;10.2;13.900.687.638.209.900
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_78;West;FALSE;2.7;20.897.142.678.267.500
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_151;West;FALSE;14.9;1.091.916.718.938.710
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_172;North;TRUE;13.1;5,07025E+15
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_79;West;FALSE;3.8;21.351.629.907.757.900
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_173;North;TRUE;5.5;28.930.145.944.417.500
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_152;North;TRUE;7.2;12.434.583.559.536.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_118;North;TRUE;7.4;11.748.754.746.728.200
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_119;North;TRUE;13.6;3.627.678.471.425.020
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_120;North;TRUE;2.3;17.852.615.084.986.800
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_121;North;TRUE;2.2;34.204.710.611.769.400
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_122;North;TRUE;13.6;20.335.979.392.632.700
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_123;North;TRUE;11.5;14.204.715.923.339.100
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_174;North;TRUE;4.8;6,01022E+15
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_153;North;TRUE;5.2;12.615.190.992.430.600
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_80;West;FALSE;2.5;22.975.369.364.429.000
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_154;North;TRUE;9.6;11.600.768.776.467.600
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_124;North;TRUE;8.1;3.581.924.206.168.430
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_211;North;TRUE;12.5;22.677.183.061.765.000
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_175;North;TRUE;4.6;10.025.570.715.720.500
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_176;North;TRUE;4.9;559.944.874.708.335
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_155;North;TRUE;11.2;14.287.406.128.012.300
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_177;North;TRUE;11.3;17.182.878.772.560.700
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_156;North;TRUE;4.6;1.449.571.722.942.410
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_178;North;TRUE;10.0;24.419.283.060.288.400
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_125;North;TRUE;13.6;10.020.489.187.922.100
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_179;North;TRUE;10.4;2.631.551.965.719.090
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_212;North;TRUE;10.5;1.492.022.858.273.260
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_180;North;TRUE;12.5;16.713.508.126.011.000
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_213;North;TRUE;6.6;1.382.115.632.942.280
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_181;North;TRUE;2.0;16.803.430.358.594.700
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_182;North;TRUE;11.0;25.068.129.653.628.200
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_157;North;TRUE;3.1;11.062.741.692.092.600
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_214;North;TRUE;5.5;22.958.471.086.655.800
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_183;North;TRUE;7.3;23.370.699.855.130.100
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_158;North;TRUE;4.0;11.680.515.413.012.500
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_126;North;TRUE;11.5;2.024.285.875.909.080
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_127;North;TRUE;11.9;19.823.305.278.803.900
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_215;North;TRUE;3.6;14.659.972.475.938.300
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_128;North;TRUE;2.7;12.527.983.908.636.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_216;North;TRUE;9.4;2.500.747.520.243.150
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_159;North;TRUE;10.8;12.311.311.054.426.200
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_160;North;TRUE;12.2;22.775.294.543.142.100
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_184;North;TRUE;2.5;1.644.203.073.849.380
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_161;North;TRUE;9.9;13.539.025.771.650.100
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_81;West;FALSE;2.2;20.829.370.522.979.800
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_217;North;TRUE;7.2;11.512.632.416.332.300
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_162;West;FALSE;7.8;1.325.171.780.992.530
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_185;North;TRUE;4.2;2.213.021.906.997.010
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_218;West;FALSE;8.9;11.273.404.411.568.700
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_186;North;TRUE;6.0;13.136.601.876.025.100
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_129;West;FALSE;8.0;818.699.023.028.556
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_219;North;TRUE;10.7;10.489.499.098.318.100
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_130;West;FALSE;10.9;25.367.353.181.538.900
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_163;North;TRUE;12.4;11.557.765.924.117.100
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_220;West;FALSE;3.4;16.353.823.767.958.300
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_221;North;TRUE;13.5;708.690.901.570.316
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_131;West;FALSE;2.9;31.970.788.499.046.400
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_132;North;TRUE;7.0;2.494.405.664.750.550
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_133;West;FALSE;9.5;4.016.805.248.125.250
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_222;North;TRUE;12.7;3.264.450.282.224.200
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_82;West;FALSE;5.8;25.977.572.207.957.900
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_134;North;TRUE;11.1;27.991.599.689.787.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_135;North;TRUE;9.0;14.846.468.240.818.100
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_136;North;TRUE;9.2;3.517.685.293.914.390
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_137;North;TRUE;4.3;33.003.581.242.343.400
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_164;North;TRUE;13.4;9.876.587.831.953.250
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_138;North;TRUE;10.8;1.376.812.365.341.940
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_223;North;TRUE;8.1;31.736.709.141.000.000
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_187;North;TRUE;4.5;24.693.511.343.447.000
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_224;North;TRUE;11.3;14.778.878.145.195.700
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_165;North;TRUE;12.2;3.715.375.522.211.900
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_188;North;TRUE;2.0;4.755.648.541.970.070
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_139;North;TRUE;6.3;22.038.369.972.068.500
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_166;North;TRUE;13.6;15.014.629.760.260.400
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_140;North;TRUE;9.8;4.114.875.092.383.830
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_225;North;TRUE;2.3;21.124.834.925.284.100
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_226;North;TRUE;9.8;10.758.763.750.059.300
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_167;North;TRUE;8.4;12.053.602.031.257.900
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_168;North;TRUE;4.5;1.473.713.511.886.430
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_189;North;TRUE;3.6;21.000.394.409.515.700
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_190;North;TRUE;4.0;22.305.578.155.720.700
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_141;North;TRUE;2.3;21.066.517.606.433.900
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_83;West;FALSE;10.0;6.652.943.335.168.640
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_227;North;TRUE;6.3;12.644.678.264.513.700
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_191;North;TRUE;14.4;11.250.493.983.196.000
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_228;North;TRUE;12.5;9.949.074.682.290.080
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_192;North;TRUE;5.3;12.604.929.401.364.400
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_142;North;TRUE;2.3;2.329.146.593.476.460
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_143;West;FALSE;8.6;12.257.783.399.597.700
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_193;North;TRUE;6.7;2.840.035.001.211.500
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_84;West;FALSE;9.7;5.958.392.547.419.870
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_194;North;TRUE;3.2;5.686.552.611.103.080
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_169;North;TRUE;4.9;11.525.834.261.352.000
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_144;North;TRUE;4.5;1.777.610.857.967.270
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_145;North;TRUE;8.1;10.452.536.281.998.900
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_229;North;TRUE;9.5;12.219.922.330.959.900
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_230;North;TRUE;8.3;27.294.884.221.209.300
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_195;North;TRUE;8.9;17.909.164.131.207.400
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_196;North;TRUE;10.3;20.025.846.832.697.800
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_85;West;FALSE;9.8;25.240.645.432.335.400
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_197;North;TRUE;2.2;939.201.619.068.601
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_86;West;FALSE;7.9;14.633.212.229.777.500
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_198;North;TRUE;13.3;2.258.484.817.328.390
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_231;North;TRUE;3.4;23.466.582.749.288.600
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_170;North;TRUE;13.3;11.854.859.927.394.400
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_199;North;TRUE;3.4;5.207.514.455.230.420
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_146;North;TRUE;8.0;1.685.855.411.125.310
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_147;West;FALSE;3.8;12.583.945.033.939.800
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_200;North;TRUE;7.9;19.178.140.726.284.800
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_171;West;FALSE;9.3;11.321.067.780.402.600
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_201;North;TRUE;5.6;14.097.471.602.919.100
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_232;West;FALSE;12.1;2.384.484.191.445.150
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_202;North;TRUE;6.5;18.713.152.806.356.800
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_148;West;FALSE;14.6;3.655.711.709.367.190
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_233;North;TRUE;7.9;16.191.320.403.369.400
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_87;West;FALSE;8.8;57.883.712.611.048.700
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_203;North;TRUE;3.4;12.175.737.830.801.900
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_88;West;FALSE;11.6;6.555.872.031.267.720
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_172;North;TRUE;12.3;1.395.030.478.930.270
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_89;West;FALSE;9.7;1.834.282.778.349.180
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_173;North;TRUE;3.5;12.731.534.342.496.700
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_174;North;TRUE;2.1;11.970.789.495.487.400
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_175;North;TRUE;6.6;11.841.669.058.782.700
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_204;North;TRUE;9.3;11.274.620.934.679.100
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_205;North;TRUE;3.0;14.376.531.096.484.000
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_176;North;TRUE;10.5;8.877.307.708.285.210
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_234;North;TRUE;6.5;13.169.978.557.908.600
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_206;North;TRUE;3.9;18.292.674.644.664.300
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_177;North;TRUE;2.2;11.075.866.225.149.200
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_178;West;FALSE;2.8;5.136.800.993.019.700
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_179;North;TRUE;9.8;13.828.170.219.903.300
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_180;West;FALSE;6.1;10.702.411.417.261.400
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_207;North;TRUE;14.2;3.345.416.066.023.800
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_181;West;FALSE;3.4;13.873.090.129.690.100
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_235;West;FALSE;11.1;870.306.968.101.482
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_182;West;FALSE;5.3;12.404.345.650.315.400
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_236;West;FALSE;6.7;1.962.504.889.756.180
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_90;West;FALSE;2.6;39.123.676.144.912.800
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_149;West;FALSE;8.2;9.657.045.244.961.640
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_150;North;TRUE;11.0;16.742.482.625.078.700
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_151;West;FALSE;11.6;3.612.708.939.642.910
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_208;North;TRUE;4.4;16.441.007.818.527.400
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_152;West;FALSE;11.5;27.655.517.857.602.400
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_209;North;TRUE;12.3;6,47143E+15
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_91;West;FALSE;6.1;2.516.644.644.307.380
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_153;West;FALSE;3.3;17.297.551.059.359
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_92;West;FALSE;14.3;23.774.418.343.765.600
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_154;West;FALSE;13.2;11.878.546.020.059.400
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_237;North;TRUE;14.9;14.105.468.414.352.000
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_183;West;FALSE;7.2;12.001.188.947.958.300
+Amul Milk 500ml;Amul;Dairy;11;16/06/2025;28/06/2025;0.5;14.1;0.31;none;Chennai;FALSE;Yes;TRUE;Chennai_184;North;TRUE;3.1;12.159.726.106.139.300
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_93;West;FALSE;8.7;60.806.690.173.675.500
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_155;North;TRUE;13.7;18.708.418.622.336.400
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_156;North;TRUE;3.9;22.290.328.857.286.600
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_238;North;TRUE;12.5;13.063.539.959.052.500
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_239;North;TRUE;12.5;21.373.021.958.271.800
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_240;North;TRUE;7.7;13.094.577.911.381.900
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_185;North;TRUE;14.2;1.181.983.937.365.840
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_186;North;TRUE;3.6;26.223.046.564.955.400
+Brown Bun Pack;Harvest Gold;Bakery;39;19/06/2025;30/06/2025;2.0;10.3;0.38;none;Chennai;FALSE;No;FALSE;Chennai_187;North;TRUE;14.9;10.107.709.782.148.000
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_210;North;TRUE;11.8;18.518.140.542.093.700
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_188;North;TRUE;8.0;14.638.086.614.531.900
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_241;North;TRUE;10.8;9.379.078.679.603.490
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_211;North;TRUE;14.1;21.419.837.801.432.900
+Kurkure Masala;PepsiCo;Snacks;148;12/06/2025;19/06/2025;0.5;0.6;1.0;donate;Delhi;TRUE;No;FALSE;Delhi_212;North;TRUE;5.6;5,95898E+15
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_189;North;TRUE;3.0;10.785.834.718.926.100
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_157;North;TRUE;4.4;16.856.177.096.364.800
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_190;North;TRUE;9.4;11.052.201.933.337.200
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_158;North;TRUE;11.4;10.849.766.621.995.600
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_159;North;TRUE;11.8;19.575.315.768.370.500
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_160;North;TRUE;4.6;22.680.690.810.111.800
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_161;North;TRUE;7.0;19.371.456.338.150.400
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_191;North;TRUE;10.5;24.061.400.368.524.800
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_213;North;TRUE;11.9;22.374.156.253.466.600
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_162;North;TRUE;12.5;19.368.119.496.043.300
+Fish Fillet 300g;FreshCatch;Meat;40;21/06/2025;25/06/2025;0.5;12.5;1.0;donate;Chennai;TRUE;Yes;TRUE;Chennai_192;North;TRUE;5.3;1.040.319.885.214.390
+Spinach Bunch;Local Farmer;Produce;268;16/06/2025;24/06/2025;0.5;4.9;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_214;North;TRUE;14.2;4.251.222.095.508.070
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_242;North;TRUE;11.1;7.157.070.501.253.890
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_193;West;FALSE;2.7;19.492.043.192.257.700
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_163;North;TRUE;8.7;19.611.621.704.669.100
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_243;West;FALSE;12.3;11.880.677.904.696.300
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_244;North;TRUE;8.7;18.745.125.919.482.200
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_94;West;FALSE;10.5;4.537.030.900.580.710
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_245;North;TRUE;13.1;9.464.282.202.785.170
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_246;North;TRUE;11.9;11.474.294.710.500.800
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_215;North;TRUE;14.4;12.434.282.773.095.300
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_247;North;TRUE;2.4;16.319.854.360.526.500
+Chicken Breast 500g;Godrej;Meat;260;25/06/2025;05/07/2025;7.0;13.0;0.57;monitor;Delhi;FALSE;Yes;TRUE;Delhi_216;North;TRUE;4.1;11.030.047.395.469.000
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_248;North;TRUE;7.1;12.703.644.460.700.500
+Fish Fillet 300g;FreshCatch;Meat;228;23/06/2025;27/06/2025;0.5;20.6;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_164;West;FALSE;11.3;20.339.801.673.361.100
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_249;North;TRUE;5.1;5.986.685.184.054.140
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_95;West;FALSE;4.3;4.886.359.560.559.460
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_165;North;TRUE;8.0;13.944.082.323.668.300
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_217;North;TRUE;9.4;19.177.765.681.330.500
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_250;North;TRUE;6.6;10.588.888.695.736.600
+Lays Chips 100g;PepsiCo;Snacks;144;14/06/2025;24/06/2025;0.5;13.6;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_194;North;TRUE;4.2;15.758.941.363.435.000
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_218;North;TRUE;8.0;8.707.032.915.706.420
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_219;North;TRUE;3.4;9.704.905.536.305.530
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_251;North;TRUE;11.8;2.530.869.081.141.240
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_220;North;TRUE;9.3;2.030.264.637.410.140
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_252;North;TRUE;8.4;14.271.208.248.167.800
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_195;North;TRUE;14.3;12.746.056.544.896.600
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_253;North;TRUE;8.0;11.841.425.546.600.000
+Chicken Breast 500g;Godrej;Meat;263;19/06/2025;24/06/2025;0.5;14.3;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_221;North;TRUE;9.3;15.065.210.878.518.000
+Brown Bun Pack;Harvest Gold;Bakery;32;24/06/2025;27/06/2025;0.5;21.3;0.6;monitor;Delhi;FALSE;No;FALSE;Delhi_222;North;TRUE;14.5;22.804.773.475.604.200
+Spinach Bunch;Local Farmer;Produce;253;12/06/2025;15/06/2025;0.5;12.6;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_254;West;FALSE;4.1;12.795.010.002.227.400
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_166;West;FALSE;5.2;2.880.459.372.813.250
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_255;West;FALSE;6.7;10.204.446.511.390.500
+Fish Fillet 300g;FreshCatch;Meat;37;15/06/2025;18/06/2025;0.5;4.2;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_96;West;FALSE;10.2;5.013.892.874.612.950
+Tomato 1kg;Local Farmer;Produce;204;18/06/2025;21/06/2025;0.5;9.7;1.0;donate;Kanpur;FALSE;Yes;TRUE;Kanpur_256;West;FALSE;7.8;8.450.181.262.716.700
+Chicken Breast 500g;Godrej;Meat;47;19/06/2025;25/06/2025;0.5;10.3;1.0;donate;Delhi;FALSE;Yes;TRUE;Delhi_223;North;TRUE;14.5;10.888.170.215.502.600
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_97;West;FALSE;6.0;1.666.534.004.430.850
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_167;North;TRUE;13.0;8.916.514.785.437.430
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_98;West;FALSE;2.7;21.461.331.738.763.400
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_224;North;TRUE;4.7;21.189.529.022.406.200
+Multigrain Cookies;Sunfeast;Bakery;60;25/06/2025;30/06/2025;2.0;10.4;0.58;monitor;Kanpur;FALSE;No;FALSE;Kanpur_257;North;TRUE;12.9;958.140.169.139.343
+Amul Milk 500ml;Amul;Dairy;185;12/06/2025;23/06/2025;0.5;8.9;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_168;West;FALSE;9.8;1.018.338.746.110.150
+Mother Dairy Butter 100g;Mother Dairy;Dairy;38;18/06/2025;28/06/2025;0.5;12.7;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_169;North;TRUE;3.0;14.390.993.823.551.100
+Brown Bun Pack;Harvest Gold;Bakery;247;25/06/2025;03/07/2025;5.0;10.0;0.99;donate;Chennai;FALSE;No;FALSE;Chennai_196;West;FALSE;14.7;869.213.549.331.709
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_225;North;TRUE;7.0;1.827.944.082.262.080
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_99;West;FALSE;2.4;6.512.379.676.850.830
+Nestlé Yogurt 150g;Nestlé;Dairy;267;13/06/2025;16/06/2025;0.5;21.8;1.0;donate;Bangalore;FALSE;No;TRUE;Bangalore_170;North;TRUE;9.7;2.253.142.552.129.390
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_171;West;FALSE;2.5;37.025.333.960.638.100
+Bingo Mad Angles;ITC;Snacks;289;27/06/2025;07/07/2025;9.0;13.2;0.49;none;Kanpur;FALSE;No;FALSE;Kanpur_258;North;TRUE;11.6;14.878.317.076.043.300
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_100;West;FALSE;8.3;1.354.032.802.652.620
+Mutton Mince 250g;Godrej;Meat;265;15/06/2025;19/06/2025;0.5;1.7;1.0;donate;Delhi;TRUE;Yes;TRUE;Delhi_226;North;TRUE;11.7;19.994.704.577.753.000
+Nestlé Yogurt 150g;Nestlé;Dairy;262;16/06/2025;20/06/2025;0.5;2.0;1.0;donate;Delhi;TRUE;No;TRUE;Delhi_227;North;TRUE;4.3;23.383.174.835.902.900
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_197;West;FALSE;3.0;14.466.216.218.567.700
+Banana 6pcs;Local Farmer;Produce;154;14/06/2025;21/06/2025;0.5;5.6;1.0;donate;Mumbai;TRUE;Yes;TRUE;Mumbai_101;West;FALSE;3.8;5.266.013.226.358.780
+White Bread;Harvest Gold;Bakery;162;26/06/2025;02/07/2025;4.0;14.2;0.57;monitor;Bangalore;FALSE;No;FALSE;Bangalore_172;West;FALSE;9.8;17.039.634.768.834.000
+Mother Dairy Butter 100g;Mother Dairy;Dairy;220;19/06/2025;23/06/2025;0.5;13.7;1.0;donate;Kanpur;FALSE;No;TRUE;Kanpur_259;West;FALSE;14.1;12.335.016.945.990.300
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_102;West;FALSE;9.1;2.556.415.330.993.600
+Lays Chips 100g;PepsiCo;Snacks;165;21/06/2025;24/06/2025;0.5;13.4;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_198;West;FALSE;14.5;12.879.737.314.507.300
+Fish Fillet 300g;FreshCatch;Meat;206;18/06/2025;29/06/2025;1.0;17.1;1.0;donate;Bangalore;TRUE;No;TRUE;Bangalore_173;North;TRUE;10.4;16.093.955.772.562.900
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_260;West;FALSE;13.7;2.310.319.440.055.140
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_199;North;TRUE;5.1;12.389.840.242.059.400
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_103;West;FALSE;11.9;27.122.737.384.963.500
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_228;North;TRUE;9.4;33.169.780.461.904.200
+Mutton Mince 250g;Godrej;Meat;96;19/06/2025;01/07/2025;3.0;22.0;0.29;none;Delhi;FALSE;Yes;TRUE;Delhi_229;North;TRUE;10.9;24.061.869.137.558.300
+Amul Milk 500ml;Amul;Dairy;12;26/06/2025;30/06/2025;2.0;4.6;0.26;none;Chennai;FALSE;No;TRUE;Chennai_200;North;TRUE;9.4;4.772.054.046.836.000
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_104;West;FALSE;8.2;1.903.784.744.741.810
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_261;North;TRUE;6.5;1.186.793.753.055.300
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_105;West;FALSE;9.4;15.755.799.829.875.400
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_262;North;TRUE;6.2;14.798.117.959.561.300
+White Bread;Harvest Gold;Bakery;261;25/06/2025;04/07/2025;6.0;20.0;0.43;none;Bangalore;FALSE;No;FALSE;Bangalore_174;West;FALSE;7.6;1.761.908.611.807.340
+Mutton Mince 250g;Godrej;Meat;271;22/06/2025;04/07/2025;6.0;8.9;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_230;North;TRUE;14.6;1.002.817.951.268.880
+Spinach Bunch;Local Farmer;Produce;115;16/06/2025;23/06/2025;0.5;22.4;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_263;West;FALSE;7.3;24.085.895.398.837.400
+Spinach Bunch;Local Farmer;Produce;145;15/06/2025;22/06/2025;0.5;15.8;1.0;donate;Kanpur;TRUE;No;TRUE;Kanpur_264;North;TRUE;14.5;17.348.187.003.496.200
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_106;West;FALSE;10.3;25.245.552.627.072.400
+Chicken Breast 500g;Godrej;Meat;100;26/06/2025;05/07/2025;7.0;2.8;1.0;donate;Kanpur;TRUE;Yes;TRUE;Kanpur_265;North;TRUE;10.3;2.826.396.302.857.040
+Bingo Mad Angles;ITC;Snacks;92;20/06/2025;28/06/2025;0.5;12.1;1.0;donate;Chennai;FALSE;No;FALSE;Chennai_201;West;FALSE;5.5;13.363.139.786.072.700
+Mutton Mince 250g;Godrej;Meat;295;26/06/2025;03/07/2025;5.0;24.6;0.48;none;Bangalore;FALSE;No;TRUE;Bangalore_175;North;TRUE;10.6;23.220.521.972.388.600
+Brown Bun Pack;Harvest Gold;Bakery;42;14/06/2025;17/06/2025;0.5;24.3;0.69;monitor;Kanpur;FALSE;Yes;FALSE;Kanpur_266;West;FALSE;14.3;25.681.618.661.960.200
+Bingo Mad Angles;ITC;Snacks;60;22/06/2025;03/07/2025;5.0;21.6;0.11;none;Delhi;FALSE;Yes;FALSE;Delhi_231;North;TRUE;3.5;2.065.317.201.988.210
+Brown Bun Pack;Harvest Gold;Bakery;90;26/06/2025;08/07/2025;10.0;22.4;0.08;none;Chennai;FALSE;Yes;FALSE;Chennai_202;West;FALSE;4.9;2.238.972.858.219.110
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_267;West;FALSE;9.4;14.455.924.608.709.900
+Bingo Mad Angles;ITC;Snacks;63;25/06/2025;02/07/2025;4.0;14.9;0.21;none;Mumbai;FALSE;No;FALSE;Mumbai_107;West;FALSE;5.4;1.660.672.753.383.780
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_203;West;FALSE;10.2;10.558.141.547.331.600
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_108;West;FALSE;14.3;2.578.339.231.658.840
+Kurkure Masala;PepsiCo;Snacks;224;24/06/2025;06/07/2025;8.0;3.6;1.0;donate;Bangalore;TRUE;Yes;FALSE;Bangalore_176;West;FALSE;5.8;29.900.170.244.378.400
+Kurkure Masala;PepsiCo;Snacks;283;12/06/2025;15/06/2025;0.5;12.9;1.0;donate;Chennai;TRUE;No;FALSE;Chennai_204;North;TRUE;7.7;14.498.749.233.806.400
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_205;West;FALSE;6.7;10.687.148.044.789.900
+Lays Chips 100g;PepsiCo;Snacks;116;14/06/2025;22/06/2025;0.5;7.0;1.0;donate;Kanpur;TRUE;Yes;FALSE;Kanpur_268;North;TRUE;8.0;6.255.189.906.190.620
+Multigrain Cookies;Sunfeast;Bakery;224;18/06/2025;29/06/2025;1.0;9.0;1.0;donate;Kanpur;TRUE;No;FALSE;Kanpur_269;West;FALSE;6.4;9.798.090.273.210.330
+Nestlé Yogurt 150g;Nestlé;Dairy;217;16/06/2025;24/06/2025;0.5;2.8;1.0;donate;Delhi;FALSE;No;TRUE;Delhi_232;North;TRUE;4.5;245.134.834.160.596
+Brown Bun Pack;Harvest Gold;Bakery;222;18/06/2025;22/06/2025;0.5;23.4;1.0;donate;Mumbai;TRUE;No;FALSE;Mumbai_109;West;FALSE;5.9;23.308.596.799.396.000
+Kurkure Masala;PepsiCo;Snacks;59;20/06/2025;23/06/2025;0.5;12.2;1.0;donate;Chennai;TRUE;Yes;FALSE;Chennai_206;West;FALSE;9.3;13.303.781.076.200.600
+Lays Chips 100g;PepsiCo;Snacks;232;23/06/2025;03/07/2025;5.0;9.7;0.96;donate;Kanpur;FALSE;No;FALSE;Kanpur_270;0;0;5.2;87.426.952.225.948
+Nestlé Yogurt 150g;Nestlé;Dairy;201;23/06/2025;26/06/2025;0.5;20.1;1.0;donate;Mumbai;FALSE;Yes;TRUE;Mumbai_110;West;FALSE;7.0;2.099.262.238.883.110
+Bingo Mad Angles;ITC;Snacks;26;15/06/2025;24/06/2025;0.5;13.7;0.76;discount;Kanpur;FALSE;No;FALSE;Kanpur_271;0;0;13.1;11.079.897.994.309.600
