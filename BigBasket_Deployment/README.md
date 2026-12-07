@@ -1,12 +1,16 @@
-# BigBasket Spoilage Prediction — Deployment Starter
+# BigBasket Inventory Analysis — Streamlit Deployment
 
-## Isi project
-- `app.py`: Streamlit application untuk prediksi `IsSpoiled`.
-- `train_model.py`: training dan penyimpanan pipeline Random Forest.
-- `data/enhanced_smart_waste_dataset_v4.csv`: dataset dari ZIP yang diberikan.
-- `models/`: lokasi penyimpanan model `.joblib` setelah training.
+## Project structure
+- `app.py`: Streamlit application with three navigation pages:
+  - Classification — Random Forest
+  - Association Rules — Apriori
+  - Business Insights
+- `train_model.py`: training and saving the Random Forest pipeline.
+- `data/enhanced_smart_waste_dataset_v4.csv`: original project dataset.
+- `data/association_rules.csv`: five selected association rules from the project's Apriori notebook.
+- `models/is_spoiled_random_forest.joblib`: saved Random Forest model.
 
-## Jalankan secara lokal (Anaconda Prompt)
+## Run locally (Anaconda Prompt)
 ```bash
 conda create -n bigbasket-app python=3.11 -y
 conda activate bigbasket-app
@@ -15,20 +19,23 @@ python train_model.py
 streamlit run app.py
 ```
 
-`python train_model.py` akan melatih model dan menyimpan file ke `models/is_spoiled_random_forest.joblib`.
-Jika file model belum ada saat aplikasi dijalankan, aplikasi juga akan melakukan training pertama kali.
+If the Random Forest model file is not available, the Classification page trains the model once and saves it for later use.
 
-## Catatan kesesuaian notebook
-Training mengikuti bagian IsSpoiled dalam notebook:
-- Target: IsSpoiled (True/False dikonversi menjadi 1/0)
-- Features: StockQty, DailySaleAvg, DaysUntilExpiry, TemperatureSensitive, TemperatureSupport, OnPromotion
-- Train-test split: 80% / 20%, random_state=42, stratify=y
-- Preprocessing: median imputation + StandardScaler untuk numerik; most-frequent imputation + OneHotEncoder untuk kategorikal
-- Random Forest: 100 estimators, gini, max_depth=None, random_state=42, class_weight=balanced
-
-## Deployment
-Upload folder project ini ke GitHub, kemudian hubungkan repository ke Streamlit Community Cloud.
-Main file path: `app.py`.
+## Random Forest configuration
+Training follows the project's `IsSpoiled` classification:
+- Target: `IsSpoiled` (True/False converted to 1/0)
+- Features: `StockQty`, `DailySaleAvg`, `DaysUntilExpiry`, `TemperatureSensitive`, `TemperatureSupport`, `OnPromotion`
+- Train-test split: 80% / 20%, `random_state=42`, stratified
+- Preprocessing: median imputation + StandardScaler for numeric features; most-frequent imputation + OneHotEncoder for categorical features
+- Random Forest: 100 estimators, gini, `max_depth=None`, `random_state=42`, `class_weight="balanced"`
 
 ## Association Rules
-Association Rules tidak termasuk dalam aplikasi klasifikasi `IsSpoiled` ini. Notebook yang disertakan perlu dilengkapi/dirujuk dengan notebook atau file Association Rules terpisah jika hasil tersebut juga harus dipresentasikan.
+The Association Rules page presents the five selected Apriori rules from the project notebook. The selected output uses minimum support 5%, minimum confidence 60%, maximum itemset length 3, and filters rules with consequent `IsSpoiled=Yes` and lift greater than 1.
+
+The displayed values are stored in `data/association_rules.csv` so the deployed app presents the exact selected notebook results without recalculating or silently changing the rule set.
+
+## Business Insights
+The Business Insights page translates those five selected rules into operational recommendations. These are associations in the observed dataset, not causal claims or guarantees about future spoilage.
+
+## Streamlit Community Cloud
+Connect this repository to Streamlit Community Cloud and select the deployment entry point `BigBasket_Deployment/app.py` (if deploying from the repository root).
